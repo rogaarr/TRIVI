@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Rodrigo">
+    <title>TRIVI - Viaja como sueñas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header fade-in">
+        <div class="logo-container">
+            <img src="logo-trivi.png" alt="TRIVI Logo" class="logo">
+            <span class="brand">TRIVI</span>
+        </div>
+        <nav class="nav">
+            <a href="#">Inicio</a>
+            <a href="#">Destinos</a>
+            <a href="#">VR</a>
+            <a href="#">IA</a>
+            <button id="btn-reservar" class="btn-small">Reservar</button>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero slide-up">
+        <h1 class="hero-title">Viaja como sueñas</h1>
+        <p class="hero-sub">Explora el mundo con IA y pruébalo antes en VR.</p>
+
+        <div class="search-box minimal-box">
+            <input type="text" placeholder="Destino">
+            <input type="date">
+            <button id="btn-reservar-hero" class="btn-main">Buscar</button>
+        </div>
+    </section>
+
+    <!-- DESTINOS -->
+    <section class="destinos fade-in">
+        <h2 class="section-title">Destinos destacados</h2>
+
+        <div class="grid">
+            <div class="card sleek">
+                <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad">
+                <h3>Tokio</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://wallpaperaccess.com/full/1145861.jpg">
+                <h3>París</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1">
+                <h3>Nueva York</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+                <h3>Maldivas</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://wallpaperaccess.com/full/1684556.jpg">
+                <h3>Roma</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://wallpaperaccess.com/full/1722072.jpg">
+                <h3>Sídney</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad">
+                <h3>Seúl</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://wallpaperaccess.com/full/1737239.jpg">
+                <h3>Madrid</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://wallpaperaccess.com/full/1127619.jpg">
+                <h3>Barcelona</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://wallpaperaccess.com/full/32511.jpg">
+                <h3>Londres</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+                <h3>Río de Janeiro</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef">
+                <h3>Bali</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://wallpaperaccess.com/full/279277.jpg">
+                <h3>Toronto</h3>
+            </div>
+
+            <div class="card sleek">
+                <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7">
+                <h3>Hong Kong</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- TECNOLOGÍA -->
+   <section class="tecnologia slide-up">
+    <h2 class="section-title">Tecnología TRIVI</h2>
+
+    <p style="text-align:center; max-width:750px; margin:0 auto 25px; font-size:15px; line-height:1.6;">
+        En TRIVI combinamos Inteligencia Artificial y Realidad Virtual para ofrecerte la forma más 
+        avanzada de planificar tus viajes. Nuestro sistema analiza miles de opciones en segundos y 
+        adapta cada recomendación a tu estilo, presupuesto y fechas ideales. Además, gracias a VR, 
+        puedes “probar” tu destino antes de reservarlo.
+    </p>
+
+    <div class="tech-grid">
+
+        <div class="tech-card">
+            <h3>Planificación con IA</h3>
+            <p>Nuestro algoritmo analiza vuelos, hoteles y actividades para crear un itinerario perfecto y personalizado.</p>
+        </div>
+
+        <div class="tech-card">
+            <h3>Experiencia VR</h3>
+            <p>Explora ciudades, playas y hoteles en Realidad Virtual antes de decidir tu viaje.</p>
+        </div>
+
+        <div class="tech-card">
+            <h3>Recomendaciones inteligentes</h3>
+            <p>La IA aprende tus gustos y te sugiere destinos basados en tu historial y preferencias reales.</p>
+        </div>
+
+        <div class="tech-card">
+            <h3>Comparación instantánea</h3>
+            <p>Compara precios, rutas y experiencias en segundos gracias a la optimización inteligente.</p>
+        </div>
+
+    </div>
+</section>
+    <!-- MODAL RESERVA -->
+    <div id="modal" class="modal">
+        <div class="modal-content slide-up">
+            <span id="closeModal" class="close">&times;</span>
+            <h2 class="modal-title">Reserva tu viaje</h2>
+
+            <form class="form-reserva">
+                <input type="text" placeholder="Nombre completo" required>
+                <input type="email" placeholder="Correo" required>
+                <input type="text" placeholder="Destino" required>
+                <div class="form-row">
+                    <input type="date" required>
+                    <input type="date" required>
+                </div>
+                <select required>
+                    <option>1 persona</option>
+                    <option>2 personas</option>
+                </select>
+                <button class="btn-main">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 TRIVI Todos los derechos reservados</p>
+    </footer>
+
+    <script>
+        const modal = document.getElementById("modal");
+        const openButtons = [
+            document.getElementById("btn-reservar"),
+            document.getElementById("btn-reservar-hero")
+        ];
+        const close = document.getElementById("closeModal");
+
+        openButtons.forEach(b => b.onclick = () => modal.style.display = "flex");
+        close.onclick = () => modal.style.display = "none";
+        window.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; };
+    </script>
+
+</body>
+</html>
